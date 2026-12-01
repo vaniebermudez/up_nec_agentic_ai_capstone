@@ -4,6 +4,37 @@ This capstone provides a web-based procurement analysis assistant built with **D
 
 The application is a simulation: approving a recommendation records the decision in the session but does not award a contract, send an email, or create a purchase order.
 
+## Application Preview
+
+### Evaluation and Human Approval
+
+![Procurement intelligence application showing the document panel, evaluation conversation, approval controls, and analysis panel](assets/app-overview.png)
+
+The main workspace is divided into a **Documents** rail and a **Conversation** panel:
+
+- Upload one RFQ, one or more quote PDFs, and matching supplier contract PDFs.
+- The document list identifies each file as an RFQ, Quote, Contract, or Ignored file.
+- Set the evaluation date and run the agent workflow.
+- Review the validated ranking, supplier costs, delivery indicators, contract risks, quote completeness, and recommendation.
+- Approve or reject the result from the role currently responsible for the approval gate.
+
+In the sample result, Meridian Packaging is the top-ranked supplier with a weighted score of 67.2. It has no high-risk clauses, a complete quote, an on-time delivery history, and an adjusted landed cost of USD 102,500.
+
+### Supplier Ranking and Score Breakdown
+
+![Analysis panel showing supplier ranking and weighted score breakdown](assets/analysis-ranking.png)
+
+The **Analysis** panel compares suppliers using the RFQ weights:
+
+- **Cost: 35%**
+- **Delivery: 25%**
+- **Quality: 20%**
+- **Contract: 20%**
+
+The stacked horizontal bar chart shows each supplier's weighted component scores. Meridian ranks first at 67.2, followed by PackWell Industries at 50.0 and Orient Box at 22.9.
+
+The sensitivity note reports how rankings change under alternate weight scenarios. It also makes the PackWell hidden-cost and freight risk, the Meridian contract stability, and the Orient Box delivery/contract risk visible to the reviewer.
+
 ## Features
 
 - Upload and inspect RFQ, quote, and contract PDFs
@@ -32,12 +63,6 @@ capstone/
 |   |-- 05_Contract_PackWell_Industries.pdf
 |   |-- 06_Contract_Meridian_Packaging.pdf
 |   |-- 07_Contract_Orient_Box.pdf
-|   |-- 08_supplier_performance.csv
-|   |-- 09_purchase_order_history.csv
-|   |-- 10_disruption_alerts.txt
-|   |-- supplier_master.csv
-|   |-- README_answer_key.md
-|   `-- answer_key_clause_risk_labels.csv
 `-- README.md
 ```
 
