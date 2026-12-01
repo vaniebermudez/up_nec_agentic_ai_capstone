@@ -32,12 +32,6 @@ capstone/
 |   |-- 05_Contract_PackWell_Industries.pdf
 |   |-- 06_Contract_Meridian_Packaging.pdf
 |   |-- 07_Contract_Orient_Box.pdf
-|   |-- 08_supplier_performance.csv
-|   |-- 09_purchase_order_history.csv
-|   |-- 10_disruption_alerts.txt
-|   |-- supplier_master.csv
-|   |-- README_answer_key.md
-|   `-- answer_key_clause_risk_labels.csv
 `-- README.md
 ```
 
